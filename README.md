@@ -10,6 +10,20 @@ TypeScript toolkit for **Generative Engine Optimization (GEO)** and **Technical 
 > - **Free Security & SSL Scanner:** [mehmethilmiozkan.com/tr/guvenlik-analizi](https://mehmethilmiozkan.com/tr/guvenlik-analizi)
 > - **Free Speed & TTFB Test:** [mehmethilmiozkan.com/tr/hiz-testi](https://mehmethilmiozkan.com/tr/hiz-testi)
 
+## Public MCP Server (Claude / Cursor / VS Code)
+
+Connect any AI assistant directly to the live **SEO, Security & Speed MCP** (no API key required):
+
+```json
+{
+  "mcpServers": {
+    "mehmethilmiozkan-seo": {
+      "url": "https://mehmethilmiozkan.com/api/mcp"
+    }
+  }
+}
+```
+
 ## Quick Start & Tests
 
 [![CI](https://github.com/ByAladagli/seo-geo-llms-txt-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/ByAladagli/seo-geo-llms-txt-kit/actions/workflows/ci.yml)
