@@ -1,0 +1,20 @@
+{
+  "name": "seo-geo-llms-txt-kit",
+  "version": "1.0.0",
+  "description": "TypeScript GEO & Technical SEO Kit: llms.txt & llms-full.txt Generator, Schema.org JSON-LD Builders (Service/FAQ/Breadcrumb) & IndexNow Ping Client",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/geo.test.ts"
+  },
+  "keywords": ["seo", "geo", "llms-txt", "indexnow", "json-ld", "schema-org", "nextjs", "ai-seo", "typescript", "sitemap"],
+  "author": "Mehmet Hilmi Özkan <https://mehmethilmiozkan.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": { "node": ">=20.0.0" }
+}
