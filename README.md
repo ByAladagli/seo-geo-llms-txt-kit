@@ -35,3 +35,8 @@ npm run typecheck
 npm test
 ```
 
+---
+
+## Web siteniz Google’da görünmüyor mu?
+
+İlk adım olarak [ücretsiz SEO analizinden](https://mehmethilmiozkan.com/tr/seo-analiz) sitenizin kontrol edilebilen ayarlarına bakabilirsiniz. Bu depo bununla ilgili geliştirici araçları içerir; Google’da dizine girme ya da sıralama garantisi vermez.
